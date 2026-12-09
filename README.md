@@ -133,7 +133,7 @@ This environment is used by:
 | `helpers/` | Utility scripts (testing, deployment, security, Slack, plan lifecycle) |
 | `infrastructure/` | WSL2 setup, Bicep modules, Windows deploy pipeline |
 | `docs/` | Design plans, retrospectives, runbooks, test plans |
-| `polytoken/` | Polytoken layer: config template, todo↔Issues bridge hooks, skills, tests (`polytoken/README.md`) |
+| `polytoken/` | Polytoken layer: config template, todo↔Issues bridge hooks, skills, the Claude-side handoff skill (`polytoken/claude-skills/`), tests (`polytoken/README.md`) |
 
 ## Git Flow
 
