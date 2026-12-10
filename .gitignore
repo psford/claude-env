@@ -91,6 +91,7 @@ slack_attachments/
 # definitions) from every fresh clone.
 !polytoken/skills/**/*.md
 !polytoken/subagents/*.md
+!polytoken/claude-skills/**/*.md
 
 # Python virtualenv
 venv/

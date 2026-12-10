@@ -24,6 +24,7 @@ secrets/      ──► per-machine files, referenced by $(cat …)           (n
 | `hooks/todo-sync.sh` | `post_tool_use` (matcher `todo_*`): mirrors todo changes to Issues. |
 | `hooks/todo-restore.sh` | `session_start`: injects the open tracked todos into every new session. |
 | `skills/`, `subagents/` | User-global definitions, discovered via `daemon.discovery.extra_*_dirs`. |
+| `claude-skills/` | Skills for the **Claude Code** side of working with polytoken. `polytoken-handoff` tells a Claude session where the shared collaboration folder is, who gets which work, and how to send and receive notes. Install: `ln -sfn "$PWD/polytoken/claude-skills/polytoken-handoff" ~/.claude/skills/polytoken-handoff` from the repo root. |
 | `secrets.example/` | One `<name>.example` per secret, instructions only. |
 | `ollama-model.sh` | Lists, loads and unloads models on the local Ollama server over its HTTP API. |
 | `tests/` | Unit tests (fake `gh`), `run.sh` (canonical gate), `acceptance.sh` (real `gh`). |
